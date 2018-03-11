@@ -1,1 +1,1 @@
-Welcome to the SSH-Banner-Linux wiki!
+Installation Guide!
