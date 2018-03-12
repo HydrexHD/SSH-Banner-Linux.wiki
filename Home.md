@@ -1,5 +1,6 @@
 # Installation Guide
 
+![alt text](https://github.com/HydrexHD/SSH-Banner-Linux/blob/master/Images/SSH-Banner.jpg)
 
 1. Install the needed Pakages with `sudo apt install ruby && sudo apt install toilet && sudo apt install acpi`
 2. Login to your Server, change in your User Home or root Directory
